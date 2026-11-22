@@ -134,28 +134,6 @@ export const el: Dict = {
         ]
       },
       {
-        "slug": "[entfernt]",
-        "name": "[entfernt]",
-        "tagline": "Ένα [entfernt] proxy που είναι δικό σου",
-        "description": "Ένα self-hosted [entfernt] proxy χτισμένο πάνω σε FastAPI που ομαδοποιεί, φιλτράρει και σερβίρει αξιόπιστα playlists. Τρέχει headless σε Unraid.",
-        "stack": [
-          "Python",
-          "HTML"
-        ],
-        "status": "live",
-        "accent": "teal",
-        "metrics": [
-          {
-            "label": "Πλατφόρμα",
-            "value": "Docker"
-          },
-          {
-            "label": "Τύπος",
-            "value": "Proxy"
-          }
-        ]
-      },
-      {
         "slug": "selfstore",
         "name": "SelfStore",
         "tagline": "Το app store σου, χωρίς Play Store",
@@ -295,7 +273,7 @@ export const el: Dict = {
     "terminal": [
       "$ docker run -d selfcoder/selfarchiver",
       "✔ archiver running on :8088",
-      "$ curl [entfernt].local/health",
+      "$ curl selfmailer.local/health",
       "✔ {\"status\":\"ok\",\"self_hosted\":true}"
     ]
   },
