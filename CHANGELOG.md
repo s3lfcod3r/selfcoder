@@ -5,6 +5,12 @@ Neueste Version zuerst.
 
 ---
 
+## 0.1.2
+- 🇬🇧 Security update: **Next.js** raised to the current release, unused 3D packages removed, build tools updated, GitHub Actions pinned to fixed versions; page description shortened.
+- 🇩🇪 Sicherheitsupdate: **Next.js** auf die aktuelle Version angehoben, ungenutzte 3D-Pakete entfernt, Build-Werkzeuge aktualisiert, GitHub-Actions auf feste Versionen gepinnt; Seitenbeschreibung gekürzt.
+
+---
+
 ## 0.1.1
 - 🇬🇧 Added an **Impressum** page and footer link; the privacy page's controller section now carries the full (service) address.
 - 🇩🇪 **Impressum**-Seite und Footer-Link ergänzt; der Verantwortliche auf der Datenschutzseite trägt jetzt die vollständige (Dienst-)Anschrift.

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://selfcoder.de"),
   title: "SelfCoder — Selbst gebaut. Selbst gehostet.",
   description:
-    "Self-hosted, quelloffene Tools: [entfernt]-Proxy, Mail-Archiver, Dashboards. Gebaut, gehostet und kontrolliert von dir.",
+    "Self-hosted Tools: Mail-Archiver, Dashboards, Medien-Analyse. Gebaut, gehostet und kontrolliert von dir.",
   keywords: ["self-hosted", "open source", "SelfArchiver", "SelfDashboard", "Homelab"],
   openGraph: {
     title: "SelfCoder — Selbst gebaut. Selbst gehostet.",
@@ -45,7 +45,7 @@ export default function RootLayout({
       <head>
         <meta
           http-equiv="Content-Security-Policy"
-          content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests;"
+          content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;"
         />
       </head>
       <body className="antialiased">

@@ -6,7 +6,7 @@
 *Entwickler-Portfolio für SelfCoder — eine Familie selbstgehosteter Tools.*
 
 [![Build](https://github.com/s3lfcod3r/selfcoder/actions/workflows/deploy.yml/badge.svg)](https://github.com/s3lfcod3r/selfcoder/actions/workflows/deploy.yml)
-![Version](https://img.shields.io/badge/version-0.1.0-33A78C)
+![Version](https://img.shields.io/badge/version-0.1.2-33A78C)
 [![License](https://img.shields.io/badge/license-All%20rights%20reserved-8A9CAA)](LICENSE)
 ![Web](https://img.shields.io/badge/web-Next.js%2016%20%2B%20React%2019-43D3AD)
 ![Deploy](https://img.shields.io/badge/deploy-GitHub%20Pages-6F95AD)
